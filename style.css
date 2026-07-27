@@ -6,7 +6,7 @@
     --fundo-senha: #00244D;
     --fundo-texto: #001E40;
     --borda: #0075FF;
-    --honk:"Honk", system-ui;
+    --fonte:"Honk", system-ui;
 }
 *{
     font-weight:400;
@@ -14,5 +14,14 @@
 body{
     color:var(--branco);
     background-color: var(--cor-de-fundo);
-    front-family
+    font-family: var (--fonte)
+}
+.titulo-principal{
+font-family: var(--fonte);
+font-size: 32px;
+}
+.titulo-secundario{
+    font-size:24px;
+    text-align:center;
+    margin:80px;
 }
